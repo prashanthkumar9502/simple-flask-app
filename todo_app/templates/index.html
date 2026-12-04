@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>To-Do App</title>
+</head>
+
+<body>
+
+    <h1>To-Do Application</h1>
+
+    <form action="/submittodoitem" method="POST">
+
+        <label>Item Name</label>
+        <input type="text" name="itemName" required>
+
+        <label>Item Description</label>
+        <textarea name="itemDescription" required></textarea>
+
+        <button type="submit">Add Item</button>
+
+    </form>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #8de3f4;
+            text-align: center;
+        }
+
+        form {
+            background: white;
+            width: 300px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        label {
+            display: block;
+            text-align: left;
+            margin-top: 15px;
+        }
+    </style>
+
+</body>
+
+</html>
